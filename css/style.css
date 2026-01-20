@@ -1,0 +1,20 @@
+p{
+    background-color: yellow;
+    color: blue;
+    font-family: "Lucida Console", "Courier New", monospace;
+    font-size: larger;
+}
+body div{
+    font-family: "Lucida Console"
+}
+body h1{
+    color: rgb(199, 22, 219);
+    font-size: large;
+    font-size: Helvetica;
+    text-align: center;
+}
+body h2{
+    color: red;
+    font-size: small;
+    font-family: Times;
+}
