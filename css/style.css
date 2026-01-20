@@ -1,3 +1,14 @@
+body h1{
+    color: rgb(199, 22, 219);
+    font-size: large;
+    font-size: Helvetica;
+    text-align: center;
+    background-color: aqua;
+    border: 3px double red;
+}
+body{
+    background-color: bisque;
+}
 p{
     background-color: yellow;
     color: blue;
@@ -7,14 +18,14 @@ p{
 body div{
     font-family: "Lucida Console"
 }
-body h1{
-    color: rgb(199, 22, 219);
-    font-size: large;
-    font-size: Helvetica;
-    text-align: center;
-}
+
 body h2{
     color: red;
     font-size: small;
     font-family: Times;
+    background-color: yellow;
+    border: 3px dotted red;
+}
+body ul{
+    border: 2px ridge white;
 }
